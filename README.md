@@ -6,6 +6,8 @@
 
 Страница опубликована на GitHub Pages: https://alexleshik-dev.github.io/novaskill-sales-dashboard/
 
+Исходный код Telegram-бота из задачи №2: https://github.com/alexleshik-dev/novaskill-email-bot
+
 ## Что внутри
 
 Одностраничный интерактивный дашборд для решения о переходе с аутсорсингового отдела продаж на собственный. Выполнен на чистом HTML, CSS и JavaScript без сборщика и внешних CDN.
