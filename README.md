@@ -2,6 +2,10 @@
 
 Тестовое задание на позицию AI Intern Product Manager / AI Intern Product Builder (Vibe Coding), LENIVINS.AI (задача №1).
 
+## Живая версия
+
+Страница опубликована на GitHub Pages: https://alexleshik-dev.github.io/novaskill-sales-dashboard/
+
 ## Что внутри
 
 Одностраничный интерактивный дашборд для решения о переходе с аутсорсингового отдела продаж на собственный. Выполнен на чистом HTML, CSS и JavaScript без сборщика и внешних CDN.
